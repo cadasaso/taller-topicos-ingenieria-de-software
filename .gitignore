@@ -1,0 +1,17 @@
+venv/
+env/
+.env
+data/
+*.db
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.vscode/
+.idea/
+*.swp
+*.swo
+.pytest_cache/
+.coverage
+htmlcov/
